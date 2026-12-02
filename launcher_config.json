@@ -1,0 +1,8 @@
+{
+    "last_model_path": "models/fastener_seg_416/weights/best.pt",
+    "last_seg_model_path": "models/fastener_boundary_416/weights/best.pt",
+    "last_cam_idx": 1,
+    "last_use_gpu": false,
+    "use_model_a": true,
+    "use_model_det": true
+}

@@ -1,0 +1,14 @@
+# Core GUI & Vision
+PyQt5>=5.15.9
+opencv-python>=4.8.0
+numpy>=1.24.0,<2.0.0
+Pillow>=10.0.0
+
+# Deep Learning & Inference Backends
+torch>=1.12.1
+torchvision>=0.13.1
+ultralytics>=8.4.0
+onnx>=1.14.0
+onnxruntime>=1.12.1
+openvino>=2023.2.0
+PyYAML>=6.0

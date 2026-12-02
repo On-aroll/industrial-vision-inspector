@@ -1,0 +1,31 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments & local interpreter config
+.venv/
+venv/
+env/
+python_path.txt
+
+# Runtime databases, logs, and auto-captured samples
+factory_data.db
+parts_inventory.db
+*.log
+error_log.txt
+检测日志/
+未识别零件抓取/
+untrained_dataset/
+known_features/
+
+# Proprietary vendor SDK binaries (place locally if using MVGigE hardware)
+MVGigE.dll
+*.exe
+*.whl
+
+# IDE & OS metadata
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
